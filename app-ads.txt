@@ -161,3 +161,4 @@ video.unrulymedia.com, 201313863, RESELLER
 videoheroes.tv, 212499, RESELLER, 064bc410192443d8
 monetrix.ai, 10761, RESELLER
 start.io, 131192070, RESELLER
+playdigo.com, 1965, RESELLER
